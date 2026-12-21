@@ -4,6 +4,8 @@ A physics-based 2D launch-for-distance arcade game in the spirit of early-2000s 
 You aim a cannon, set its power, fire a giant cartoon cockroach across a suburban neighbourhood, and try to
 go further than last time. TNT, trampolines, boxing gloves and fans keep the run going; spikes end it.
 
+![Procedural art mock-up (rendered outside Unity)](Docs/art_preview.png)
+
 > **Status:** I wrote this without a Unity Editor available (see [Testing](#testing-results)).
 > All C# compiles with **0 errors and 0 warnings** against Unity reference assemblies, but nobody has
 > played it in Unity yet. Please read [Known issues](#known-issues--limitations) before your first Play.
